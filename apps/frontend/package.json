@@ -20,7 +20,7 @@
     "@pinia/colada-nuxt": "latest",
     "@pinia/nuxt": "latest",
     "@vueuse/nuxt": "latest",
-    "nuxt": "^4.4.8",
+    "nuxt": "^4.6.4",
     "pinia": "latest",
     "tailwindcss": "^4.3.1",
     "zod": "latest"
